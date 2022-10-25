@@ -1,19 +1,19 @@
 :technologist: 임형대 - FrontEnd
-<p></p>
-: HOME, ProfilePage 
+<br>
+: HomePage, ProfilePage <br>
 : ProfilePage - Connection FE2BE
-<p></p>
+<br><br>
 :technologist: 최진영 - BackEnd
-<p></p>
-: SQL DATABASE 
+<br>
+: SQL DATABASE <br>
 : ProfilePage - Connection of BE2FE
-<p></p>
+<br><br>
 :technologist: 김준섭 - BackEnd, SmartContract
-<p></p>
-: MintPage - Connection of BE2FE
+<br>
+: MintPage - Connection of BE2FE <br>
 : BackEnd - Connection of BE2FE
-<p></p>
+<br><br>
 :technologist: 서민석 - FrontEnd, SmartContract
-<p></p>
-: MintPage - Connection of FE2BE
+<br>
+: MintPage - Connection of FE2BE <br>
 : ProfilePage - Connection of FE2BE
