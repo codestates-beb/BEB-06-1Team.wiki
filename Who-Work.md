@@ -1,4 +1,4 @@
-:technologist: 임형대 - FrontEnd
+<div>:technologist: 임형대 - FrontEnd</div>
 : HOME, ProfilePage 
 : ProfilePage - Connection FE2BE
 
