@@ -16,4 +16,4 @@
 :technologist: 서민석 - FrontEnd, SmartContract
 <br>
 : MintPage - Connection of FE2BE <br>
-: ProfilePage - Connection of FE2BE
+: ProfilePage - Connection of BE2FE
